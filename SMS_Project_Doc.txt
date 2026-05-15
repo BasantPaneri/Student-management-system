@@ -1,0 +1,55 @@
+=========================================================================
+SMS - Project Structure  
+=======================MVC (Modal View Controller)=======================
+Cuntroler 
+- Main 
+
+Services 
+- Student Register 
+- Authentication
+- Utility
+- LOG
+
+Model/DAO(Data Access Objetcs)
+- Student 
+- User 
+
+=============Main Classes========================
+Main 
+Student 
+Student Register 
+Authentication 
+User
+Utility 
+LOG
+
+=========DFD(Data Flow Diagram)/ HLD(High Level Design) =============
+Sign In/ Sign Up ->
+ -> SignUp -> SignIn 
+ -> SignIN -> View Student List/ Refister Student/ Delete Student/ Logout
+            -> View Studetn List -> show All Student Registered by that teacher 
+            -> Register Student -> Create new Student 
+            -> Delete Student -> With Roll number Delete Student 
+            -> Logout -> Redirect to home Menu 
+
+--------ENTITY(DAO/Model)---------
+Student, User(Teacher)
+
+--------Role in Application ---------
+role = Teacher 
+
+--------Entity Realtionship Diagram  ---------
+ Data Base
+ - RDBMS 
+    - Student [], user[] 
+
+                class Student{                             class User{
+      --            private String name;     
+     Primary Key    private int rollNumber;                   String name;       --
+      --            private String teacher;   ------------>   String email;    Primary Key 
+      --            private String standard;                  String password;   --
+                }                                           }
+            FIg 1. - Class Digram
+
+    Primary Key of Teacher Used in Student Class To Uniquely identify stundent of that perticular Teacher.......
+
